@@ -10,28 +10,33 @@ export default {
     this.setColorTheme();
     this.listenToThemeChanges();
     this.setLocale(window.chatwootConfig.selectedLocale);
+    this.onToggleTheme = () => this.toggleColorTheme();
+    window.addEventListener('unichat-toggle-theme', this.onToggleTheme);
+  },
+  beforeUnmount() {
+    window.removeEventListener('unichat-toggle-theme', this.onToggleTheme);
   },
   methods: {
+    toggleColorTheme() {
+      const next = this.theme === 'dark' ? 'light' : 'dark';
+      this.applyTheme(next);
+    },
+    applyTheme(next) {
+      this.theme = next;
+      document.documentElement.classList.toggle('dark', next === 'dark');
+      document.documentElement.style.setProperty('color-scheme', next);
+    },
     setColorTheme() {
-      if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        this.theme = 'dark';
-        document.documentElement.classList.add('dark');
-      } else {
-        this.theme = 'light';
-        document.documentElement.classList.remove('dark');
-      }
+      const prefersDark = window.matchMedia(
+        '(prefers-color-scheme: dark)'
+      ).matches;
+      this.applyTheme(prefersDark ? 'dark' : 'light');
     },
     listenToThemeChanges() {
       const mql = window.matchMedia('(prefers-color-scheme: dark)');
 
       mql.onchange = e => {
-        if (e.matches) {
-          this.theme = 'dark';
-          document.documentElement.classList.add('dark');
-        } else {
-          this.theme = 'light';
-          document.documentElement.classList.remove('dark');
-        }
+        this.applyTheme(e.matches ? 'dark' : 'light');
       };
     },
     setLocale(locale) {

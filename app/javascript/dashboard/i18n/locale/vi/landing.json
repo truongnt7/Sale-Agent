@@ -1,0 +1,69 @@
+{
+  "LANDING": {
+    "NAV": {
+      "LOGIN": "Đăng nhập",
+      "ENTER": "Vào ứng dụng",
+      "THEME": "Đổi giao diện",
+      "LANGUAGE": "Ngôn ngữ",
+      "VI": "VI",
+      "EN": "EN"
+    },
+    "HERO": {
+      "EYEBROW": "Chăm sóc khách cho đội ngũ nhỏ",
+      "TITLE": "Mọi kênh. Một hộp thư.",
+      "BODY": "Gom chat website, Facebook, Instagram, WhatsApp, email, Telegram và TikTok vào một hàng chờ chung. Cả đội trả lời cùng nhau, hồ sơ khách được giữ lại, AI soạn những câu trả lời lặp mỗi ngày.",
+      "PRIMARY": "Dùng thử",
+      "SECONDARY": "Đăng nhập"
+    },
+    "PREVIEW": {
+      "TITLE": "Hội thoại",
+      "OPEN": "Đang mở",
+      "MINE": "Của tôi",
+      "WAITING": "Đang hỏi giá",
+      "WEBSITE": "Website",
+      "NOTE": "Bản nháp AI sẵn sàng để xem",
+      "FIRST_NAME": "Lan Anh",
+      "SECOND_NAME": "Minh"
+    },
+    "FEATURES": {
+      "TITLE": "Việc đội ngũ dùng mỗi ngày",
+      "LEAD": "Dành cho shop, phòng khám, trung tâm và agency đang nói chuyện với khách ở nhiều nơi.",
+      "INBOX": {
+        "TITLE": "Hộp thư chung",
+        "BODY": "Phân công hội thoại, lưu câu trả lời mẫu, không còn mỗi người trả lời trên điện thoại riêng."
+      },
+      "CUSTOMERS": {
+        "TITLE": "Hồ sơ khách",
+        "BODY": "Giữ liên hệ, công ty, nhãn và những thông tin còn cần sau khi cuộc chat kết thúc."
+      },
+      "AI": {
+        "TITLE": "Kịch bản AI",
+        "BODY": "Dạy câu trả lời về giá, giờ mở cửa và đặt lịch. Khiếu nại vẫn chuyển cho người. Xem bản nháp trước khi tự gửi."
+      },
+      "REPORTS": {
+        "TITLE": "Nhìn cho rõ",
+        "BODY": "Theo dõi thời gian trả lời, hội thoại đang mở và mức hài lòng sau khi đóng."
+      }
+    },
+    "STEPS": {
+      "TITLE": "Bắt đầu từ một kênh",
+      "ONE": {
+        "TITLE": "Mở không gian làm việc",
+        "BODY": "Mỗi doanh nghiệp một tài khoản. Nhân viên chỉ thấy khách của mình."
+      },
+      "TWO": {
+        "TITLE": "Gắn chat website",
+        "BODY": "Dán một đoạn script trước cuối trang. Tin nhắn rơi vào hộp thư."
+      },
+      "THREE": {
+        "TITLE": "Trả lời theo đội",
+        "BODY": "Thêm các kênh đang dùng, rồi bật AI khi câu trả lời đã đúng."
+      }
+    },
+    "CHANNELS": {
+      "TITLE": "Kênh có thể gắn",
+      "ITEMS": "Website, Facebook, Instagram, WhatsApp, Email, Telegram, TikTok, Line, SMS"
+    },
+    "FOOTER": "Bàn chăm sóc khách cho doanh nghiệp nhỏ. Không thay kế toán, kho hay pipeline bán hàng."
+  }
+}

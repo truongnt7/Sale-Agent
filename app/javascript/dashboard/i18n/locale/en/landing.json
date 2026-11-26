@@ -1,0 +1,69 @@
+{
+  "LANDING": {
+    "NAV": {
+      "LOGIN": "Log in",
+      "ENTER": "Open app",
+      "THEME": "Switch appearance",
+      "LANGUAGE": "Language",
+      "VI": "VI",
+      "EN": "EN"
+    },
+    "HERO": {
+      "EYEBROW": "Customer conversations for small teams",
+      "TITLE": "Every channel. One inbox.",
+      "BODY": "Bring website chat, Facebook, Instagram, WhatsApp, email, Telegram and TikTok into one shared queue. Your team replies together, the customer record stays, and AI drafts the answers you repeat every day.",
+      "PRIMARY": "Try it",
+      "SECONDARY": "Log in"
+    },
+    "PREVIEW": {
+      "TITLE": "Conversations",
+      "OPEN": "Open",
+      "MINE": "Mine",
+      "WAITING": "Waiting on price",
+      "WEBSITE": "Website",
+      "NOTE": "AI draft is ready for review",
+      "FIRST_NAME": "Lan Anh",
+      "SECOND_NAME": "Minh"
+    },
+    "FEATURES": {
+      "TITLE": "What your team uses every day",
+      "LEAD": "Built for shops, clinics, schools and agencies that talk to customers in more than one place.",
+      "INBOX": {
+        "TITLE": "Shared inbox",
+        "BODY": "Assign conversations, save replies, and stop each person answering from their own phone."
+      },
+      "CUSTOMERS": {
+        "TITLE": "Customer record",
+        "BODY": "Keep contacts, companies, labels and the details that matter after the chat ends."
+      },
+      "AI": {
+        "TITLE": "AI scenarios",
+        "BODY": "Teach replies for price, hours and bookings. Complaints stay with a person. Drafts come before auto-send."
+      },
+      "REPORTS": {
+        "TITLE": "A clear picture",
+        "BODY": "See response time, open conversations and satisfaction after a conversation is closed."
+      }
+    },
+    "STEPS": {
+      "TITLE": "Start with one channel",
+      "ONE": {
+        "TITLE": "Open a workspace",
+        "BODY": "Each business gets its own account. Staff only see their customers."
+      },
+      "TWO": {
+        "TITLE": "Add website chat",
+        "BODY": "Paste one script before the end of the page. Messages land in the inbox."
+      },
+      "THREE": {
+        "TITLE": "Reply as a team",
+        "BODY": "Add the channels you already use, then turn on AI once the answers are right."
+      }
+    },
+    "CHANNELS": {
+      "TITLE": "Channels you can connect",
+      "ITEMS": "Website, Facebook, Instagram, WhatsApp, Email, Telegram, TikTok, Line, SMS"
+    },
+    "FOOTER": "A shared customer desk for small businesses. It does not replace accounting, inventory or a sales pipeline."
+  }
+}

@@ -1,5 +1,6 @@
 import { frontendURL } from 'dashboard/helper/URLHelper';
 
+import Landing from './landing/Index.vue';
 import Login from './login/Index.vue';
 import SamlLogin from './login/Saml.vue';
 import Signup from './auth/signup/Index.vue';
@@ -10,6 +11,12 @@ import PasswordEdit from './auth/password/Edit.vue';
 import { getShopifyBillingRedirect } from '../helpers/AuthHelper';
 
 export default [
+  {
+    path: '/',
+    name: 'landing',
+    component: Landing,
+    meta: { ignoreSession: true },
+  },
   {
     path: frontendURL('login'),
     name: 'login',

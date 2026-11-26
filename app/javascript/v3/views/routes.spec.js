@@ -1,6 +1,13 @@
 import routes from './routes';
 
 describe('authentication routes', () => {
+  it('keeps the marketing page public at the site root', () => {
+    const landing = routes.find(route => route.name === 'landing');
+
+    expect(landing.path).toBe('/');
+    expect(landing.meta.ignoreSession).toBe(true);
+  });
+
   const loginRoute = routes.find(route => route.name === 'login');
   const ssoLoginRoute = routes.find(route => route.name === 'sso_login');
 
